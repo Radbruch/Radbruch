@@ -1,30 +1,24 @@
-<h2>Hi, I'm Zhou Weichen 👋 <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
+# Weichen Zhou
 
-![](https://raw.githubusercontent.com/halfrost/halfrost/master/icons/header_.png)
+Backend Engineering Lead at [dtcpay](https://dtcpay.com/).
 
+I work on financial infrastructure spanning digital wallets,
+card payments, foreign exchange and open banking.
 
+My background is in finance and computer science.
+I'm interested in distributed systems, financial technology
+and how AI changes the way engineers think and work.
 
-<h3>Most used languages</h3>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=radbruch&hide_title=true&hide_border=true&layout=compact&langs_count=6&text_color=000&icon_color=fff&bg_color=0,52fa5a,4dfcff,c64dff&theme=graywhite" />
-    
-  </tr>
-</table>
+### GitHub Accounts
 
-<h3>GitHub streak</h3>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=radbruch&theme=neon-palenight" />
+- Personal — [@Radbruch](https://github.com/Radbruch)
+- Work — `@weichen-zhou_dtcpay` (dtcpay Enterprise)
 
+Most of my professional contributions take place within
+dtcpay's private GitHub Enterprise environment.
 
-<!--
-**Radbruch/Radbruch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Elsewhere
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/weichen-zhou-radbruch/)
+· [ORCID](https://orcid.org/0009-0000-8827-6914)
+· [ResearchGate](https://www.researchgate.net/profile/Weichen-Zhou-4)
